@@ -1,0 +1,369 @@
+/* ============================
+   CSS Variables (Theme)
+============================ */
+:root {
+  --recruiter-primary-color: #3498db; /* Blue */
+  --recruiter-primary-hover: #2980b9;
+  --recruiter-secondary-color: #95a5a6; /* Grey for toggles/less emphasis */
+  --recruiter-secondary-hover: #7f8c8d;
+  --recruiter-edit-color: #e74c3c; /* Red for edit */
+  --recruiter-edit-hover: #c0392b;
+  --recruiter-background-light: #f4f7f6; /* Very light grey page bg */
+  --recruiter-background-white: #ffffff;
+  --recruiter-text-dark: #2c3e50;
+  --recruiter-text-medium: #555;
+  --recruiter-text-light: #6c757d;
+  --recruiter-border-color: #e0e0e0;
+  --recruiter-shadow-color: rgba(0, 0, 0, 0.08);
+  --recruiter-shadow-hover: rgba(0, 0, 0, 0.12);
+
+  --recruiter-border-radius: 12px; /* Consistent large radius */
+  --recruiter-spacing-sm: 0.5rem;
+  --recruiter-spacing-md: 1rem;
+  --recruiter-spacing-lg: 1.5rem;
+  --recruiter-spacing-xl: 2rem;
+}
+
+/* ============================
+   Layout Containers
+============================ */
+.recruiter-page-container {
+  padding: var(--recruiter-spacing-xl) var(--recruiter-spacing-md);
+  background-color: var(--recruiter-background-light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--recruiter-text-medium);
+}
+
+.recruiter-section {
+  background-color: var(--recruiter-background-white);
+  padding: var(--recruiter-spacing-lg);
+  border-radius: var(--recruiter-border-radius);
+  margin-bottom: var(--recruiter-spacing-xl);
+  box-shadow: 0 4px 12px var(--recruiter-shadow-color);
+  border: 1px solid var(--recruiter-border-color);
+}
+
+/* ============================
+   Section Specific Styles
+============================ */
+
+/* --- Post Job Card --- */
+.post-job-card .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--recruiter-spacing-xl);
+}
+
+.post-job-card .card-title {
+  font-size: 1.5rem; /* Make title distinct */
+  font-weight: 600;
+  color: var(--recruiter-text-dark);
+  margin-bottom: var(--recruiter-spacing-sm);
+}
+
+.post-job-card .card-text {
+  font-size: 1rem;
+  color: var(--recruiter-text-light);
+  margin-bottom: var(--recruiter-spacing-lg);
+  line-height: 1.5;
+}
+
+/* Control the image size */
+.post-job-card img.img-fluid {
+  width: 80px !important; /* Use !important if needed */
+  height: 80px !important;
+  max-width: none !important; /* Override bootstrap */
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: var(--recruiter-spacing-lg);
+  border: 3px solid var(--recruiter-border-color);
+  padding: var(--recruiter-spacing-sm);
+  background-color: var(--recruiter-background-white);
+}
+
+.post-job-card .btn-primary {
+    margin-top: var(--recruiter-spacing-md);
+}
+
+/* --- Government Jobs Section --- */
+.government-jobs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--recruiter-spacing-lg);
+  padding-bottom: var(--recruiter-spacing-md);
+  border-bottom: 1px solid var(--recruiter-border-color);
+}
+
+.government-jobs-header h2 {
+  font-size: 1.6rem; /* Consistent heading size */
+  font-weight: 600;
+  color: var(--recruiter-text-dark);
+  margin: 0;
+  border: none;
+  padding: 0;
+  text-align: left;
+  flex-grow: 1;
+}
+
+/* Apply styles to the components nested inside */
+.recruiter-section > .government-jobs-display,
+.recruiter-section > .government-jobs-admin {
+    margin-top: var(--recruiter-spacing-lg); /* Add space below header */
+    padding: 0; /* Remove padding if container adds it */
+    border: none; /* Remove borders if container adds it */
+    box-shadow: none; /* Remove shadow if container adds it */
+}
+
+
+/* --- Recruiter's Posted Jobs Section --- */
+.recruiter-section h2 { /* General h2 style within sections */
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--recruiter-text-dark);
+  margin-bottom: var(--recruiter-spacing-lg);
+  padding-bottom: var(--recruiter-spacing-md);
+  border-bottom: 1px solid var(--recruiter-border-color);
+  text-align: center; /* Center the title for this section */
+}
+
+/* Style for the cards holding recruiter's jobs */
+.recruiter-section .job-card {
+  border: 1px solid var(--recruiter-border-color);
+  border-radius: calc(var(--recruiter-border-radius) / 1.5); /* Slightly smaller radius */
+  background-color: var(--recruiter-background-white);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Ensure cards align height in grid */
+  box-shadow: 0 2px 5px var(--recruiter-shadow-color);
+  overflow: hidden;
+}
+.recruiter-section .job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px var(--recruiter-shadow-hover);
+}
+
+.recruiter-section .job-card .card-body {
+  padding: var(--recruiter-spacing-lg);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.recruiter-section .job-card .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--recruiter-primary-color);
+  margin-bottom: var(--recruiter-spacing-md);
+}
+
+.recruiter-section .job-card .card-text {
+  color: var(--recruiter-text-medium);
+  margin-bottom: var(--recruiter-spacing-sm);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.recruiter-section .job-card .card-text strong {
+  color: var(--recruiter-text-dark);
+}
+
+.recruiter-section .job-card .btn { /* Edit button */
+  margin-top: auto;
+  align-self: flex-start;
+  font-size: 0.85rem;
+  padding: var(--recruiter-spacing-sm) var(--recruiter-spacing-md);
+}
+
+/* ============================
+   Buttons (General)
+============================ */
+.btn {
+  font-weight: 500;
+  letter-spacing: 0.025rem;
+  border-radius: calc(var(--recruiter-border-radius) / 2); /* Standard button radius */
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none; /* For Link component */
+  border: 1px solid transparent;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px var(--recruiter-shadow-hover);
+}
+
+.btn-primary {
+  background-color: var(--recruiter-primary-color);
+  border-color: var(--recruiter-primary-color);
+  color: var(--recruiter-background-white);
+}
+.btn-primary:hover {
+  background-color: var(--recruiter-primary-hover);
+  border-color: var(--recruiter-primary-hover);
+  color: var(--recruiter-background-white);
+}
+
+.btn-secondary {
+  background-color: var(--recruiter-secondary-color);
+  border-color: var(--recruiter-secondary-color);
+  color: var(--recruiter-background-white);
+}
+.btn-secondary:hover {
+  background-color: var(--recruiter-secondary-hover);
+  border-color: var(--recruiter-secondary-hover);
+  color: var(--recruiter-background-white);
+}
+
+.btn-outline-primary { /* For edit button */
+    color: var(--recruiter-edit-color);
+    border-color: var(--recruiter-edit-color);
+    background-color: transparent;
+}
+.btn-outline-primary:hover {
+    color: var(--recruiter-background-white);
+    background-color: var(--recruiter-edit-color);
+    border-color: var(--recruiter-edit-color);
+}
+
+/* ============================
+   Modal Styles (Bootstrap Overrides/Enhancements)
+============================ */
+.modal.show .modal-dialog {
+  margin-top: 5%;
+}
+
+.modal-content {
+  border-radius: var(--recruiter-border-radius);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: none;
+}
+
+.modal-header {
+  background-color: var(--recruiter-primary-color);
+  color: var(--recruiter-background-white);
+  border-top-left-radius: var(--recruiter-border-radius);
+  border-top-right-radius: var(--recruiter-border-radius);
+  padding: var(--recruiter-spacing-md) var(--recruiter-spacing-lg);
+  border-bottom: none;
+}
+
+.modal-header .modal-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.modal-header .close {
+  color: var(--recruiter-background-white);
+  opacity: 0.9;
+  font-size: 1.6rem;
+  text-shadow: none;
+  background: none;
+  border: none;
+  padding: 0; /* Remove default padding */
+  margin: 0; /* Remove default margin */
+}
+.modal-header .close:hover { opacity: 1; }
+
+.modal-body {
+  padding: var(--recruiter-spacing-lg);
+  background-color: var(--recruiter-background-white);
+}
+
+.modal-body .form-group {
+  margin-bottom: var(--recruiter-spacing-lg);
+}
+
+.modal-body label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: var(--recruiter-spacing-sm);
+  color: var(--recruiter-text-dark);
+}
+
+/* Assuming Bootstrap's .form-control class is used */
+.modal-body .form-control {
+  border-radius: calc(var(--recruiter-border-radius) / 2);
+  border: 1px solid var(--recruiter-border-color);
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.modal-body .form-control:focus {
+  border-color: var(--recruiter-primary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2); /* Focus ring */
+  outline: none;
+}
+
+.modal-footer {
+  padding: var(--recruiter-spacing-md) var(--recruiter-spacing-lg);
+  background-color: var(--recruiter-background-light);
+  border-bottom-left-radius: var(--recruiter-border-radius);
+  border-bottom-right-radius: var(--recruiter-border-radius);
+  border-top: 1px solid var(--recruiter-border-color);
+  display: flex;
+  justify-content: flex-end; /* Align buttons right */
+  gap: var(--recruiter-spacing-md); /* Space between buttons */
+}
+
+.modal-backdrop.show { /* Ensure backdrop has correct opacity */
+    opacity: 0.5;
+}
+
+/* Alert styles */
+.alert {
+  padding: var(--recruiter-spacing-md);
+  margin-bottom: var(--recruiter-spacing-lg);
+  border: 1px solid transparent;
+  border-radius: var(--recruiter-border-radius);
+}
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+/* ============================
+   Responsive Adjustments
+============================ */
+@media (max-width: 768px) {
+  .recruiter-section h2,
+  .government-jobs-header h2 {
+    font-size: 1.4rem;
+  }
+  .recruiter-section .job-card .card-title {
+    font-size: 1.1rem;
+  }
+  .government-jobs-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .government-jobs-header h2 {
+    text-align: center;
+    margin-bottom: var(--recruiter-spacing-md);
+    padding-bottom: var(--recruiter-spacing-md);
+    border-bottom: 1px solid var(--recruiter-border-color);
+  }
+  .government-jobs-header button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .recruiter-page-container {
+    padding: var(--recruiter-spacing-lg) var(--recruiter-spacing-sm);
+  }
+  .recruiter-section {
+    padding: var(--recruiter-spacing-md);
+    border-radius: calc(var(--recruiter-border-radius) / 1.5); /* Smaller radius */
+  }
+  .modal-body, .modal-footer, .modal-header {
+     padding: var(--recruiter-spacing-md);
+  }
+  .modal-dialog {
+      margin: var(--recruiter-spacing-sm); /* Reduce modal margin */
+  }
+}

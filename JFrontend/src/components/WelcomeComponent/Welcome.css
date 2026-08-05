@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+
+.wc-landing-page {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.wc-landing-header {
+    background: url('https://img.freepik.com/free-photo/colleagues-working-project-discussing-details_114579-2817.jpg?t=st=1735886784~exp=1735890384~hmac=97f695fe2149bf7c41201b3d8f22ea3fc8145e2631255e0f678fcf2e9ef430a2&w=1060') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    margin: 0;
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.wc-landing-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.wc-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.wc-text-section {
+    color: white;
+    max-width: 800px;
+    text-align: center;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+.wc-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    animation: slideInLeft 1.5s ease-out;
+}
+
+.wc-high {
+    color: #ff6f61;
+}
+
+.wc-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    animation: slideInLeft 1.5s ease-out 0.5s;
+}
+
+.wc-cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.wc-cta-button {
+    background-color: #ff6f61;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-family: 'Inter', sans-serif;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.wc-cta-button:hover {
+    transform: scale(1.05);
+    background-color: #e05d50;
+}
+
+.wc-features {
+    padding: 80px 20px;
+    background-color: #f8f9fa;
+}
+
+.wc-features-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #2c3e50;
+}
+
+.wc-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wc-feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.wc-feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.wc-feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.wc-feature-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.wc-feature-description {
+    color: #666;
+    line-height: 1.6;
+}
+
+.wc-user-reviews {
+    padding: 80px 20px;
+    background-color: #fff;
+}
+
+.wc-reviews-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #2c3e50;
+}
+
+.wc-reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wc-review-card {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.wc-review-card:hover {
+    transform: translateY(-5px);
+}
+
+.wc-user-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.wc-user-name {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.wc-user-review {
+    color: #666;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .wc-title {
+        font-size: 2.5rem;
+    }
+    
+    .wc-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .wc-cta-button {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+    
+    .wc-feature-card {
+        padding: 20px;
+    }
+    
+    .wc-user-image {
+        width: 80px;
+        height: 80px;
+    }
+}

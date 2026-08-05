@@ -1,0 +1,451 @@
+/* Main Layout */
+.applicant-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Navigation */
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.navigation button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.navigation button.active {
+  background-color: #3498db;
+  color: white;
+}
+
+.navigation button:hover {
+  background-color: #2980b9;
+  color: white;
+}
+
+/* Main Content */
+.main-content {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.tab-content {
+  padding: 20px;
+}
+
+.tab-content h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Profile Form */
+.edit-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #34495e;
+  font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="date"],
+.form-group textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Certificates */
+.certificates-list {
+  margin: 10px 0;
+}
+
+.certificate-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.certificate-item button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.add-certificate {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.add-certificate input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.add-certificate button {
+  padding: 8px 16px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* File Upload */
+.file-upload {
+  margin: 10px 0;
+}
+
+.file-upload input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px dashed #ddd;
+  border-radius: 4px;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.save-btn, .edit-btn {
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  padding: 10px 20px;
+  background: #95a5a6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Profile Info Display */
+.profile-info {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.profile-info p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.profile-info .certificates ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.profile-info .certificates li {
+  padding: 5px 0;
+}
+
+/* Jobs List */
+.jobs-list {
+  overflow-x: auto;
+}
+
+.jobs-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.jobs-list th,
+.jobs-list td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.jobs-list th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.status.under-review {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+.status.rejected {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.status.interview-scheduled {
+  background-color: #2ecc71;
+  color: white;
+}
+
+/* Stats */
+.stats {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+/* ATS Analyzer Styles */
+.ats-analyzer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.upload-section,
+.job-description-section {
+  margin-bottom: 20px;
+}
+
+.file-input {
+  width: 100%;
+  padding: 10px;
+  border: 2px dashed #ddd;
+  border-radius: 4px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.file-hint {
+  font-size: 0.8em;
+  color: #666;
+  margin-top: 5px;
+}
+
+.job-description-input {
+  width: 100%;
+  min-height: 150px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  resize: vertical;
+  font-family: inherit;
+  margin: 10px 0;
+}
+
+.analyze-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.analyze-button:hover {
+  background-color: #2980b9;
+}
+
+.analyze-button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+/* ATS Results */
+.results-section {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.score-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.score-container {
+  width: 100%;
+  height: 24px;
+  background-color: #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.score-bar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  transition: width 0.5s ease-in-out;
+}
+
+.score-label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.keywords-section {
+  margin-top: 20px;
+}
+
+.keywords-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.keyword-pill {
+  background-color: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 0.9em;
+}
+
+.keywords-hint {
+  font-size: 0.9em;
+  color: #666;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* About Section */
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+}
+
+/* Contact Section */
+.contact-info {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+.contact-hours {
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  color: #7f8c8d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .applicant-dashboard {
+    padding: 10px;
+  }
+
+  .navigation {
+    flex-direction: column;
+  }
+
+  .navigation button {
+    width: 100%;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+
+  .jobs-list {
+    font-size: 14px;
+  }
+
+  .jobs-list th,
+  .jobs-list td {
+    padding: 8px;
+  }
+
+  .certificate-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .add-certificate {
+    flex-direction: column;
+  }
+}

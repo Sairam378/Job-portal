@@ -1,0 +1,308 @@
+/* Admin Container */
+.admin-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  min-height: 100vh;
+  background: #121212;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+/* Heading */
+.admin-container h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Table Styles */
+.applicants-table {
+  width: 100%;
+  max-width: 1200px;
+  border-collapse: collapse;
+  margin-top: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.applicants-table th,
+.applicants-table td {
+  padding: 15px 20px;
+  border: 1px solid #444;
+  text-align: left;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.applicants-table th {
+  background: #333;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.applicants-table tr:nth-child(even) {
+  background: #1f1f1f;
+}
+
+.applicants-table tr:hover {
+  background: #3a3a3a;
+}
+
+/* Buttons */
+.action-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background: #1e90ff;
+  color: white;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+}
+
+.save-btn {
+  background: #32cd32;
+  color: white;
+}
+
+.cancel-btn {
+  background: #808080;
+  color: white;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.action-btn:active {
+  transform: scale(0.95);
+}
+/* .headingd{
+  margin-top: 20px;
+  margin-bottom: 0px;
+} */
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  background: #333;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 12px 15px;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #1e90ff;
+}
+
+/* Error Message */
+.error-message {
+  color: #ff4d4d;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInTable {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply table animation */
+.applicants-table {
+  animation: fadeInTable 1s ease-out;
+}
+
+
+/* Hover Effect for Table Rows */
+.applicants-table tr {
+  transition: background 0.3s ease;
+}
+
+.applicants-table tr:hover {
+  background: #444;
+}
+
+.holder{
+  background-color:#1f1f1f;
+}
+/* Login Container */
+.login-container {
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  background: #222;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  animation: slideIn 1s ease-in-out;
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-card h2 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  animation: shake 0.4s ease-in-out;
+}
+
+/* Input Fields */
+.login-card input {
+  width: 100%;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #333;
+  color: #fff;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #1e90ff;
+  box-shadow: 0 0 10px #1e90ff;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(45deg, #1e90ff, #6495ed);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.login-btn:hover {
+  background: linear-gradient(45deg, #6495ed, #1e90ff);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(30, 144, 255, 0.5);
+}
+
+.login-btn:active {
+  transform: scale(0.95);
+}
+.go-back-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #ccc;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.go-back-btn:hover {
+  background-color: #999;
+}
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-5px);
+  }
+}

@@ -1,0 +1,247 @@
+/* Custom navbar class to apply unique styles */
+.custom-navbar {
+    background-color: black !important; 
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Ensure the navbar stays on top of other content */
+}
+
+/* Custom navbar brand styling */
+.custom-navbar .navbar-brand {
+    color: white;
+    font-size: 1.5rem;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #ccc; /* Lighter hover effect */
+    text-decoration: none;
+}
+
+/* Custom navbar nav links alignment */
+.custom-navbar-nav {
+    margin-left: auto;
+}
+
+/* Nav link styling */
+.custom-navbar-nav .nav-link {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-right: 1rem;
+    transition: color 0.3s;
+    display: flex; /* Use flex to align the icon and text */
+    align-items: center; /* Vertically center the icon with the text */
+}
+
+.custom-navbar-nav .nav-link:hover {
+    color: #ccc; /* Lighter hover effect */
+}
+
+/* Navbar dropdown styling */
+.custom-navbar .dropdown-menu {
+    background-color: black;
+    border: none;
+}
+
+.custom-navbar .dropdown-item {
+    color: white;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.custom-navbar .dropdown-item:hover {
+    background-color: #444; /* Slightly lighter background on hover */
+    color: #fff; /* Ensure text remains visible */
+}
+
+/* Custom navbar toggler (hamburger menu) for mobile view */
+.custom-navbar .navbar-toggler {
+    border: none;
+}
+
+.custom-navbar .navbar-toggler-icon {
+    background-color: white; /* Customize toggler icon color */
+    border-radius: 2px;
+    width: 30px;
+    height: 3px;
+    display: block;
+    position: relative;
+}
+
+.custom-navbar .navbar-toggler-icon::before,
+.custom-navbar .navbar-toggler-icon::after {
+    content: "";
+    background-color: white;
+    width: 30px;
+    height: 3px;
+    position: absolute;
+    left: 0;
+    transition: transform 0.3s;
+}
+
+.custom-navbar .navbar-toggler-icon::before {
+    top: -8px;
+}
+
+.custom-navbar .navbar-toggler-icon::after {
+    top: 8px;
+}
+.space{
+    margin-right: 4px;
+}
+ /* Add hover effect to show the dropdown menu */
+ .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    position: absolute;
+  right: 0; /* Align dropdown to the right */
+  margin-top: 0px;
+  margin-right: 10px; /* Adjust vertical spacing */
+  width: 200px; /* Increase the width of the dropdown menu */
+  z-index: 1000;
+  }
+  
+  /* Customize dropdown menu */
+  .dropdown-menu {
+    background-color: black;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Dropdown item styling */
+  .dropdown-item {
+    color: white;
+    font-size: 1.1rem; /* Increase font size */
+    padding: 12px 16px; /* Increase padding for better spacing */
+    transition: background-color 0.3s;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #444; /* Slightly lighter background on hover */
+    color: #fff; /* Ensure text remains visible */
+  }
+  .navbar .dropdown-toggle::after {
+    display: none; /* Hides the triangle */
+  }
+
+.navbar {
+    background-color: #000;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.navbar-logo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar-logo:hover {
+    color: #fff;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    margin: 0 15px;
+    position: relative;
+    color:white
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.nav-link:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+    background-color: #000;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 12px 16px;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Mobile menu button */
+.navbar-toggler {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 960px) {
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 90vh;
+        position: absolute;
+        top: 80px;
+        left: -100%;
+        opacity: 1;
+        transition: all 0.5s ease;
+        background: #000;
+    }
+
+    .nav-menu.active {
+        left: 0;
+        opacity: 1;
+        transition: all 0.5s ease;
+        z-index: 1;
+    }
+
+    .nav-item {
+        margin: 20px 0;
+    }
+
+    .navbar-toggler {
+        display: block;
+    }
+}

@@ -1,0 +1,233 @@
+/* ============================
+   CSS Variables (Theme) - Copied for consistency, can be shared via global CSS
+============================ */
+:root {
+  --gov-primary-color: #1a73e8;
+  --gov-primary-hover: #1765cc;
+  --gov-secondary-color: #6c757d;
+  --gov-secondary-hover: #5a6268;
+  --gov-success-color: #34a853;
+  --gov-success-hover: #2d8e45;
+  --gov-danger-color: #ea4335;
+  --gov-danger-hover: #c5382d;
+  --gov-background-light: #f8f9fa;
+  --gov-background-white: #ffffff;
+  --gov-text-dark: #202124;
+  --gov-text-medium: #5f6368;
+  --gov-text-light: #80868b;
+  --gov-border-color: #dadce0;
+  --gov-shadow-color: rgba(0, 0, 0, 0.1);
+
+  --gov-border-radius: 8px;
+  --gov-spacing-sm: 0.5rem;
+  --gov-spacing-md: 1rem;
+  --gov-spacing-lg: 1.5rem;
+}
+
+/* ============================
+   Admin Container & General Styles
+============================ */
+.government-jobs-admin {
+  padding: var(--gov-spacing-lg);
+  background-color: var(--gov-background-white);
+  border-radius: var(--gov-border-radius);
+  border: 1px solid var(--gov-border-color);
+  box-shadow: 0 2px 4px var(--gov-shadow-color);
+  font-family: 'Roboto', 'Arial', sans-serif;
+  color: var(--gov-text-medium);
+}
+
+.government-jobs-admin h1,
+.government-jobs-admin h2 {
+  font-weight: 500;
+  color: var(--gov-text-dark);
+  margin-bottom: var(--gov-spacing-lg);
+  text-align: center;
+}
+
+.government-jobs-admin h1 {
+  font-size: 1.6rem;
+  border-bottom: 1px solid var(--gov-border-color);
+  padding-bottom: var(--gov-spacing-md);
+}
+
+.government-jobs-admin h2 {
+  font-size: 1.4rem;
+  margin-top: var(--gov-spacing-lg); /* Space above sections */
+}
+
+/* ============================
+   Admin Form Styles
+============================ */
+.admin-form-container {
+  margin-bottom: var(--gov-spacing-lg);
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive columns */
+  gap: var(--gov-spacing-md) var(--gov-spacing-lg); /* Row and column gap */
+  background-color: var(--gov-background-light);
+  padding: var(--gov-spacing-lg);
+  border-radius: var(--gov-border-radius);
+  border: 1px solid var(--gov-border-color);
+}
+
+.admin-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-form label {
+  margin-bottom: var(--gov-spacing-sm);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--gov-text-medium);
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="number"],
+.admin-form input[type="date"],
+.admin-form select,
+.admin-form textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--gov-border-color);
+  border-radius: calc(var(--gov-border-radius) / 2);
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background-color: var(--gov-background-white); /* Ensure inputs are white */
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+  border-color: var(--gov-primary-color);
+  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+  outline: none;
+}
+
+.admin-form input:disabled,
+.admin-form select:disabled,
+.admin-form textarea:disabled {
+  background-color: #e9ecef; /* Disabled background */
+  cursor: not-allowed;
+}
+
+.admin-form textarea {
+  min-height: 120px; /* Taller textarea */
+  resize: vertical;
+  grid-column: 1 / -1; /* Span full width */
+}
+
+.admin-form .form-group.full-width { /* Helper class if needed */
+    grid-column: 1 / -1;
+}
+
+.admin-form .submit-btn {
+  grid-column: 1 / -1; /* Span full width */
+  justify-self: center; /* Center button */
+  padding: 0.75rem 2rem;
+  margin-top: var(--gov-spacing-md);
+  background-color: var(--gov-success-color);
+  border-color: var(--gov-success-color);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border-radius: calc(var(--gov-border-radius) / 2);
+  border: none;
+}
+.admin-form .submit-btn:hover:not(:disabled) {
+  background-color: var(--gov-success-hover);
+  border-color: var(--gov-success-hover);
+  box-shadow: 0 2px 4px var(--gov-shadow-color);
+}
+.admin-form .submit-btn:disabled {
+    background-color: #a5d6a7; /* Lighter green when disabled */
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+
+/* ============================
+   Messages
+============================ */
+.success-message,
+.error-message {
+  text-align: center;
+  padding: var(--gov-spacing-md);
+  margin: var(--gov-spacing-lg) 0;
+  border-radius: var(--gov-border-radius);
+  font-size: 0.95rem;
+}
+
+.success-message {
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.error-message {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+/* ============================
+   Posted Jobs List (in Admin Panel)
+============================ */
+.posted-jobs {
+  margin-top: var(--gov-spacing-lg);
+}
+
+.jobs-list { /* Reusing class name, style specifically for admin context */
+  display: grid;
+  gap: var(--gov-spacing-md);
+  grid-template-columns: 1fr; /* Simple list view for admin */
+}
+
+.jobs-list .job-card { /* Admin job card styling */
+  background-color: var(--gov-background-light);
+  border: 1px solid var(--gov-border-color);
+  border-radius: var(--gov-border-radius);
+  padding: var(--gov-spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gov-spacing-sm);
+}
+
+.jobs-list .job-card h3 {
+  font-size: 1.1rem;
+  color: var(--gov-primary-color);
+  margin: 0;
+  font-weight: 500;
+}
+
+.jobs-list .job-card p {
+  font-size: 0.9rem;
+  color: var(--gov-text-medium);
+  margin: 0;
+}
+
+.jobs-list .job-card p strong {
+  color: var(--gov-text-dark);
+  font-weight: 500;
+}
+
+/* ============================
+   Responsive Adjustments
+============================ */
+@media (max-width: 768px) {
+  .admin-form {
+      grid-template-columns: 1fr; /* Stack form fields */
+  }
+  .admin-form textarea,
+  .admin-form .submit-btn {
+       grid-column: auto; /* Reset spanning */
+  }
+  .admin-form .submit-btn {
+      justify-self: stretch; /* Full width button */
+  }
+} 

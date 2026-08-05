@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+} */
+
+/* Container */
+.nsc-container {
+  padding: 20px;
+  background: linear-gradient(135deg, #1a1a1a, #2c3e50);
+  min-height: 100vh;
+}
+
+/* Heading */
+.nsc-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* Application Cards */
+.nsc-applications {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.nsc-application-card {
+  background: #2c3e50;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nsc-application-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nsc-application-text {
+  font-size: 1rem;
+  color: #cccccc;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.nsc-button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  background: #ff6f61;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.close{
+  margin-top: 30px;
+  margin-left: 42%;
+  background-color: white;
+  color: black;
+}
+.nsc-button:hover {
+  background: #e05d50;
+  transform: translateY(-2px);
+}
+
+.nsc-withdraw-btn {
+  background: #ff4d4d;
+}
+
+.nsc-withdraw-btn:hover {
+  background: #cc0000;
+}
+
+/* Error Message */
+.nsc-error {
+  color: #e74c3c;
+  font-size: 1.2rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Modal */
+.nsc-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.nsc-modal-content {
+  background: #2c3e50;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nsc-modal-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.nsc-modal-text {
+  font-size: 1rem;
+  color: #cccccc;
+  margin-bottom: 10px;
+}
+
+.nsc-resume-link {
+  color: #ff6f61;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nsc-resume-link:hover {
+  color: #e05d50;
+}
+
+.nsc-modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Animations */
+@keyframes nsc-fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

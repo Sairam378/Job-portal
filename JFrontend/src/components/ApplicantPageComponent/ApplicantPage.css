@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+} */
+
+/* Container */
+.ac-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #1a1a1a, #2c3e50);
+  min-height: 100vh;
+}
+
+/* Search Bar */
+.ac-search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.ac-search-box {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+}
+
+.ac-search-input {
+  width: 100%;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: 1px solid #444;
+  border-radius: 25px;
+  background: #1e1e1e;
+  color: #ffffff;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ac-search-input:focus {
+  border-color: #ff6f61;
+  box-shadow: 0 0 5px #ff6f61;
+}
+
+.ac-suggestions-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #2c3e50;
+  border: 1px solid #444;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.ac-suggestion-item {
+  padding: 10px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.ac-suggestion-item:hover {
+  background: #ff6f61;
+}
+
+/* Job Listings */
+.ac-job-listings {
+  margin-top: 40px;
+}
+
+.ac-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.ac-job-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Job Card */
+.ac-job-card {
+  background: #2c3e50;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Ensures content and button are spaced properly */
+}
+
+.ac-job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.ac-job-title {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-align: center;
+}
+.ac-job-detail {
+  font-size: 1rem;
+  color: #cccccc;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.ac-apply-btn {
+  width: 100%;
+  padding: 10px;
+  background: #ff6f61;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: auto; /* Pushes button to the bottom of the card */
+}
+
+.ac-apply-btn:hover {
+  background: #e05d50;
+}
+
+/* Modals */
+.ac-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.ac-modal-content {
+  background: #2c3e50;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.ac-modal-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.ac-modal-text {
+  font-size: 1rem;
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+
+.ac-modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ac-yes-btn,
+.ac-no-btn,
+.ac-close-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.ac-yes-btn {
+  background: #28a745;
+  color: #ffffff;
+}
+
+.ac-yes-btn:hover {
+  background: #218838;
+}
+
+.ac-no-btn {
+  background: #dc3545;
+  color: #ffffff;
+}
+
+.ac-no-btn:hover {
+  background: #c82333;
+}
+
+.ac-close-btn {
+  background: #ff6f61;
+  color: #ffffff;
+}
+
+.ac-close-btn:hover {
+  background: #e05d50;
+}
+
+/* Filter Controls Styling */
+.ac-filters {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.ac-filter-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ac-filter-group label {
+  color: #fff;
+  font-size: 14px;
+  min-width: 80px;
+}
+
+.ac-filter-group select {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  min-width: 180px;
+}
+
+.ac-filter-group select:hover {
+  border-color: #666;
+}
+
+.ac-filter-group select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
